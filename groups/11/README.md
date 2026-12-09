@@ -36,6 +36,7 @@
 | [Геометрия](https://official.contest.yandex.ru/contest/100882/enter) | 07.10.26 – 21.10.26 |
 | [Графы и DFS](https://official.contest.yandex.ru/contest/101920/enter) | 21.10.26 – 18.11.26 |
 | [BFS](https://official.contest.yandex.ru/contest/103944/enter) | 18.11.26 – 29.11.26 |
+| [Продвинутые применения DFS](https://official.contest.yandex.ru/contest/104436/enter) | 25.11.26 – 20.12.26 |
 
 ## Творческие работы
 
